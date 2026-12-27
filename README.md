@@ -20,23 +20,17 @@
     <br>
     ${\textsf{\color{#A8B4C8}communicate if i make you uncomfortable.}}$
     <br>
+    ${\textsf{\color{#A8B4C8}i hate drama, drama avoidant. i will make opinions in "public drama", however if its friends falling out etc i will be protecting myself from it.}}$
+    <br>
   </details>
   <br>
   <details>
 <summary>${\textsf{\color{#71A37C}extra}}$ ${\textsf{\color{#62BC97}info}}$</summary>
-    ${\textsf{\color{#A8B4C8}basic dni, block freely. dni pro/dark/comship}}$
+    ${\textsf{\color{#A8B4C8}MY SPECIAL INTEREST IS MY OC UNIVERSE!!!!!! i will want to talk about it a lot, even if im quiet about it/dont ask much!!!!}}$
     <br>
-    ${\textsf{\color{#A8B4C8}unstrict identity, possible plurality}}$
+    ${\textsf{\color{#A8B4C8}i am up for making friends!!!! i love meeting new people, even if im socially anxious sometimes!}}$
     <br>
-    ${\textsf{\color{#A8B4C8}memory issues, conflicting behaviour and interests etc}}$
-    <br>
-    ${\textsf{\color{#A8B4C8}typically either quiet or talkative, tell me if im too much}}$
-    <br>
-    ${\textsf{\color{#A8B4C8}i need tonetags, otherwise i will struggle to understand your tone}}$
-    <br>
-    ${\textsf{\color{#A8B4C8}i am autistic; i may seem uninterested when topics arent of my interest}}$
-    <br>
-    ${\textsf{\color{#A8B4C8}communicate if i make you uncomfortable.}}$
+    ${\textsf{\color{#A8B4C8}i love gifting/recieving gift skins.... drool emoji... will probably only do it w friends tho !!!!!!}}$
     <br>
   </details>
 </div>
